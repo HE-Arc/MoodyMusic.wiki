@@ -1,3 +1,8 @@
+### 24.09.2017 - 2h
+
+* Mise en place du Wiki
+* Démarrage du cahier des charges
+
 ### 22.09.2017 - 1h
 
 * Première revue hebdomadaire avec David Grunenwald
