@@ -47,7 +47,7 @@ A la première utilisation de l'application un message de bienvenue ainsi qu'un 
 Différents thèmes graphique peuvent être choisi par l'utilisateur comme un thème sombre ou clair par exemple.
 
 # Objectifs secondaire
-Cette catégorie regroupe le contenu qui n'est pas en lien directe avec les principes de base de l'application, mais qui indique quelques directions que la suite du développement pourrait prendre. Il est peu probable que ces fonctionnalités soient intégrées à l'application, mais il est tout de même intéressant de les lister afin d'avoir une idée des alternatives futures. \\
+Cette catégorie regroupe le contenu qui n'est pas en lien directe avec les principes de base de l'application, mais qui indique quelques directions que la suite du développement pourrait prendre. Il est peu probable que ces fonctionnalités soient intégrées à l'application, mais il est tout de même intéressant de les lister afin d'avoir une idée des alternatives futures.
 
 ### Lecteur de musique
 
