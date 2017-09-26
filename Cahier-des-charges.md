@@ -49,6 +49,6 @@ Différents thèmes graphique peuvent être choisi par l'utilisateur comme un th
 # Objectifs secondaire
 Cette catégorie regroupe le contenu qui n'est pas en lien directe avec les principes de base de l'application, mais qui indique quelques directions que la suite du développement pourrait prendre. Il est peu probable que ces fonctionnalités soient intégrées à l'application, mais il est tout de même intéressant de les lister afin d'avoir une idée des alternatives futures. \\
 
-## Lecteur de musique
+### Lecteur de musique
 
 L'objectif principale de ce projet n'est pas de créer une application de lecture de musique tel qu'il en existe des centaines. Cependant, afin de rendre l'application plus versatile un lecteur de musique pourrait être implémenté. Ce dernier permettrait à l'utilisateur de lire ses musiques sans être obligé d'utiliser une playlist générée par l'application.
