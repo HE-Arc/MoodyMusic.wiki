@@ -18,12 +18,24 @@ L'application est capable de prendre un cliché via le capteur frontal du smartp
 
 ### Génération de playlist pour une humeur donnée
 
-Les musiques présentes sur le téléphone sont triées en plusieurs playlists selon les humeurs qu'elles suscitent.
+Les musiques présentes sur le téléphone sont triées en plusieurs playlists selon les humeurs qu'elles suscitent. Ces playlists sont affiché à l'utilisateur.
 
 ## Fonctionnalités intermédiaires
+
+### Lecteur de playlist
+
+L'application possède un écran de lecture musical. Ce lecteur permet de lire les musiques d'une des playlists généré. Les boutons de navigation classique d'un lecteur tel que pause/play, précédent/suivant, sont disponible pour naviguer au travers d'une playlist.
 
 ### Paramétrage
 
 ## Fonctionnalités avancées
 
+### Tutoriel première utilisation
+
+A la première utilisation de l'application un message de bienvenue ainsi qu'un tutoriel d'utilisation est affiché.
+
 # Objectifs secondaire
+
+## Lecteur de musique
+
+L'objectif principale de ce projet n'est pas de créer une application de lecture de musique tel qu'il en existe des centaine. Cependant, afin de rendre l'application plus versatile un lecteur de musique pourrait être implémenté. Ce derniers permettrait à l'utilisateur de lire ses musique sans être obligé d'utiliser une playlist généré par l'application.
