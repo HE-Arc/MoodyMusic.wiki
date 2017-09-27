@@ -10,7 +10,7 @@ Ce projet à été proposé par Ghorbel Hatem dans le cadre du cours P3 d'automn
 
 Ce chapitre décrit les fonctionnalités imaginées pour le logiciel. Il est divisé en trois catégories classant les différentes propriétés de l'application en fonction de leur importance.
 
-## Fonctionnalités de base
+## Objectifs primaire
 
 ### Reconnaissance d'émotion
 
@@ -20,7 +20,7 @@ L'application est capable de prendre un cliché via le capteur frontal du smartp
 
 Les musiques présentes sur le téléphone sont triées en plusieurs playlists selon les humeurs qu'elles suscitent. Ces playlists sont affichées à l'utilisateur. Pour effectuer le tri, un algorithme de classification sera développé. Celui-ci s'appuiera sur les méta-données (tags) des musiques.
 
-## Fonctionnalités intermédiaires
+## Objectifs secondaire
 
 ### Lecteur de playlist
 
@@ -36,7 +36,7 @@ Un écran de paramétrage permet à l'utilisateur de configurer l'application. L
 
 De plus, un bouton permettra d'actualiser les playlists générées si de nouvelles musiques ont été ajouté sur le smartphone.
 
-## Fonctionnalités avancées
+## Objectifs tertiaire
 
 ### Tutoriel première utilisation
 
@@ -46,7 +46,7 @@ A la première utilisation de l'application un message de bienvenue ainsi qu'un 
 
 Différents thèmes graphique peuvent être choisi par l'utilisateur comme un thème sombre ou clair par exemple.
 
-# Objectifs secondaire
+# Objectifs facultatifs
 Cette catégorie regroupe le contenu qui n'est pas en lien directe avec les principes de base de l'application, mais qui indique quelques directions que la suite du développement pourrait prendre. Il est peu probable que ces fonctionnalités soient intégrées à l'application, mais il est tout de même intéressant de les lister afin d'avoir une idée des alternatives futures.
 
 ### Lecteur de musique
