@@ -4,7 +4,7 @@ Et si le choix automatique de musique en fonctions de nos humeurs et de nos éta
 
 L'objectif de ce travail est de concevoir et de réaliser un prototype d'un système de sélection de morceau de musique en fonction de nos émotions. Il s'agit dans un premier temps d'étudier et de choisir une solution de classification d'émotion en se basant sur des images prise par smartphone. Par la suite développer un système d'expert simple (en se basant sur des règles simplifiées) pour proposer à l'utilisateur une musique appropriée.
 
-Ce projet à été proposé par Ghorbel Hatem dans le cadre du cours P3 d'automne de la Haute-Ecole Arc. Il est réalisé par Axel Rieben sous la supervision de David Grunenwald. Les quelques paragraphes qui suivent présente le cahier des charges fixé pour ce projet.
+Ce projet à été proposé par Nabil Ouerhani dans le cadre du cours P3 d'automne de la Haute-Ecole Arc. Il est réalisé par Axel Rieben sous la supervision de David Grunenwald. Les quelques paragraphes qui suivent présente le cahier des charges fixé pour ce projet.
 
 # Description des fonctionnalités
 
