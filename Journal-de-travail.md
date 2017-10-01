@@ -1,3 +1,21 @@
+## 1 octobre 2017
+
+* Test d'applications Android similaire et documentation dans le cahier des spécifications
+* Démarrage des maquettes
+
+**3h**
+
+## 27 septembre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Avancement du cahier des spécifications
+* Recherches et test d'applications similaires
+* Maquettes graphiques
+
+**30min**
+
 ## 26 septembre 2017
 
 * Avancement du cahier des charges
@@ -14,8 +32,13 @@
 
 ## 22 septembre 2017
 
-* Première revue hebdomadaire avec David Grunenwald
 * Création du dépôt GitHub
+
+### Première revue hebdomadaire avec David Grunenwald
+Tâches
+
+* Cahier des charges pour la semaine suivante
+* Recherches/documentations sur les différentes API disponible
 
 **1h**
 
