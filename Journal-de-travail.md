@@ -1,6 +1,13 @@
+## 2 octobre 2017
+
+* Finalisation des maquettes
+
+**2h**
+
 ## 1 octobre 2017
 
 * Test d'applications Android similaire et documentation dans le cahier des spécifications
+* Tentative de récupération de données réseau des applications testé avec Wireshark
 * Démarrage des maquettes
 
 **3h**
