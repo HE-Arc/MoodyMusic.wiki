@@ -1,3 +1,8 @@
+## 3 octobre 2017
+
+* Établissement de la liste des tâches
+* Avancement des spécifications
+
 ## 2 octobre 2017
 
 * Finalisation des maquettes
