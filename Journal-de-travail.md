@@ -1,3 +1,20 @@
+## 9 octobre 2017
+
+* Comparaison et choix d'une API de reconnaissance d'émotion (voir cahier des spécifications)
+
+**4h**
+
+## 4 octobre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Choix d'un mode de classification des musiques
+* Planification pour la semaine suivante
+* Avancer les chapitres sur l'état de l'art
+
+**45min**
+
 ## 3 octobre 2017
 
 * Établissement de la liste des tâches
