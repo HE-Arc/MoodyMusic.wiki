@@ -1,3 +1,9 @@
+## 11 octobre 2017
+
+* Comparaison et choix d'une API pour la classification des musiques (voir cahier des spécifications)
+
+**4h**
+
 ## 9 octobre 2017
 
 * Comparaison et choix d'une API de reconnaissance d'émotion (voir cahier des spécifications)
