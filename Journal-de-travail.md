@@ -1,3 +1,9 @@
+## 13 octobre 2017
+
+* Finalisation de la planification et réalisation du diagramme de Gantt
+
+**3h**
+
 ## 11 octobre 2017
 
 * Comparaison et choix d'une API pour la classification des musiques (voir cahier des spécifications)
