@@ -1,5 +1,13 @@
 ## 13 octobre 2017
 
+* Réalisation du diagramme de cas d'utilisation
+* Début du diagramme de classes
+* Début du MCD
+
+**4h**
+
+## 13 octobre 2017
+
 * Finalisation de la planification et réalisation du diagramme de Gantt
 
 **3h**
