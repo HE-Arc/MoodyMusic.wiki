@@ -1,6 +1,8 @@
 ## 22 octobre 2017
 
+* Rédaction d'un chapitre qui définit les liens entre émotion détecté et playlist jouée dans le cahier des spécifications
 
+**2h30**
 
 ## 20 octobre 2017
 
