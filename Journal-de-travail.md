@@ -1,4 +1,26 @@
-## 13 octobre 2017
+## 22 octobre 2017
+
+
+
+## 20 octobre 2017
+
+* Correction du cahier des spécifications 
+
+**1h**
+
+## 18 octobre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Revoir tableau des sous-conclusions du cahier des spécifications
+* Faire un lien entre l'émotion détectée et la playlist jouée
+* Finir les diagrammes
+* Démarrer le code / jouer avec les API
+
+**30min**
+
+## 17 octobre 2017
 
 * Réalisation du diagramme de cas d'utilisation
 * Début du diagramme de classes
