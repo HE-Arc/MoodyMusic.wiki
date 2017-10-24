@@ -1,3 +1,11 @@
+## 24 octobre 2017
+
+* Finalisation des diagrammes (UML, MCD) pour le cahier de spécifications
+* Création du projet et liaison avec Git
+* Recherches documentaires pour la phase de développement
+
+**4h**
+
 ## 22 octobre 2017
 
 * Rédaction d'un chapitre qui définit les liens entre émotion détecté et playlist jouée dans le cahier des spécifications
