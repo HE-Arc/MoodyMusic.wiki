@@ -1,3 +1,20 @@
+## 29 octobre 2017
+
+* Menu de navigation
+
+**3h**
+
+## 25 octobre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Ajouter tableau des tâches non planifiées (imprévues)
+* Corrections des diagrammes MCD et use case
+* Commencer les tâches de la phase de développement
+
+**45min**
+
 ## 24 octobre 2017
 
 * Finalisation des diagrammes (UML, MCD) pour le cahier de spécifications
