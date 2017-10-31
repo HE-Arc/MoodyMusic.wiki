@@ -1,1 +1,1 @@
-[PDF Cahier des spécifactions](files/Moody Music - Cahier des spécifications détaillées v1.pdf "Cahier des spécifications PDF")
+[PDF Cahier des spécifactions](files/Moody_Music_Cahier_des_spécifications_détaillées_v1.pdf)
