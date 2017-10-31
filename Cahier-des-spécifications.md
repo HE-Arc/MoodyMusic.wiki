@@ -1,3 +1,1 @@
-Spécifications à venir...
-
-https://www.sharelatex.com/project/59c0e01683ebc56cf730d42c
+[PDF Cahier des spécifactions](files/Moody Music - Cahier des spécifications détaillées v1.pdf "Cahier des spécifications PDF")
