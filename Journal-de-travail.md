@@ -1,6 +1,18 @@
+## 31 octobre 2017
+
+* Fonctionnalité basique de preview de la caméra et de prise de photo
+
+**4h**
+
+## 30 octobre 2017
+
+* Correction des diagrammes et des tâches dans le cahier des spécifications
+
+**1h**
+
 ## 29 octobre 2017
 
-* Menu de navigation
+* Menu de navigation avec deux onglets
 
 **3h**
 
