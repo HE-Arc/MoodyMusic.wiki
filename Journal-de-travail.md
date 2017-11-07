@@ -1,3 +1,22 @@
+## 7 novembre 2017
+
+* Début du processus de détection d'émotion sur une image en utilisant la librairie "face4j"
+
+**4h**
+
+## 6 novembre 2017
+
+* Amélioration de la preview camera et de la prise de photo en utilisant "camerapreview"
+
+**2h**
+
+## 1 novembre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Envoie photo à l'API et détection de l'émotion
+
 ## 31 octobre 2017
 
 * Fonctionnalité basique de preview de la caméra et de prise de photo
