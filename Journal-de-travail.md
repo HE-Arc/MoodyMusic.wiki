@@ -1,3 +1,22 @@
+
+## 14 novembre 2017
+
+* Gestion des erreurs et affichage des résultats pour la détection d'émotions
+
+**3h**
+
+## 12 novembre 2017
+
+* Création d'une requête HTTP en java à destination de l'API SkyBiometry et décodage de la réponse
+
+**3h**
+
+## 10 novembre 2017
+
+* Essai de requêtes et documentation sur l'API Face SkyBiometry
+
+**1h**
+
 ## 7 novembre 2017
 
 * Début du processus de détection d'émotion sur une image en utilisant la librairie "face4j"
