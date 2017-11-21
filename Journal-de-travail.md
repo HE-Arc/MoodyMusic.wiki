@@ -1,3 +1,16 @@
+## 19 novembre 2017
+
+* Création des classes de gestion de la base de données
+* Documentation sur la récupération de tags sur les musiques d'un smartphone
+
+**4h**
+
+## 19 novembre 2017
+
+* Démarrage du rapport de clôture
+* Test et débogage de la détection d'émotion
+
+**3h**
 
 ## 14 novembre 2017
 
