@@ -1,4 +1,4 @@
-## 19 novembre 2017
+## 21 novembre 2017
 
 * Création des classes de gestion de la base de données
 * Documentation sur la récupération de tags sur les musiques d'un smartphone
