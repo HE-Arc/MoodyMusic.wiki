@@ -1,3 +1,10 @@
+## 26 novembre 2017
+
+* Amélioration du système de demande de permission dans le but d'ajouter la permission d'accès au périphérique de stockage
+* Récupération de l'ensemble des musiques du téléphone avec leur métadonnées
+
+**3h30**
+
 ## 21 novembre 2017
 
 * Création des classes de gestion de la base de données
