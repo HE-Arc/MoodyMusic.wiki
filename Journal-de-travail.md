@@ -1,3 +1,21 @@
+## 30 novembre 2017
+
+* Fork et modification de la librairie "java-gracenote" pour la rendre importable avec graddle
+
+**1h30**
+
+## 29 novembre 2017
+
+* Démarrage de la récupération d'humeur pour une musique avec l'API Gracenote en utilisant la librairie "java-gracenote"
+
+**2h00**
+
+## 27 novembre 2017
+
+* Insertion des musiques dans la base de données
+
+**2h00**
+
 ## 26 novembre 2017
 
 * Amélioration du système de demande de permission dans le but d'ajouter la permission d'accès au périphérique de stockage
