@@ -1,8 +1,15 @@
+## 02 décembre 2017
+
+* Layouts basiques pour les listes de l'interface graphique du player
+
+**1h00**
+
 ## 30 novembre 2017
 
 * Fork et modification de la librairie "java-gracenote" pour la rendre importable avec graddle
+* Récupération des humeurs pour une musique et insertion dans la base de données
 
-**1h30**
+**3h30**
 
 ## 29 novembre 2017
 
