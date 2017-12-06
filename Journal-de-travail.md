@@ -1,8 +1,15 @@
+## 05 décembre 2017
+
+* Affichage des musique de chaque playlist et lecture audio basique
+
+**3h30**
+
 ## 02 décembre 2017
 
 * Layouts basiques pour les listes de l'interface graphique du player
+* Affichage des playlists par émotion disponibles
 
-**1h00**
+**3h00**
 
 ## 30 novembre 2017
 
