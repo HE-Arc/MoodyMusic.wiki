@@ -1,3 +1,24 @@
+## 12 décembre 2017
+
+* Débogage de l'affichage
+* Création d'un service de lecture de musique
+
+**4h00**
+
+## 08 décembre 2017
+
+* Création d'une liste des tâches pour la fin du projet
+
+**0h30**
+
+## 06 décembre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Débogage (affichage, classification)
+* Commencer le lecteur de musique
+
 ## 05 décembre 2017
 
 * Affichage des musique de chaque playlist et lecture audio basique
@@ -36,6 +57,13 @@
 * Récupération de l'ensemble des musiques du téléphone avec leur métadonnées
 
 **3h30**
+
+## 22 novembre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Avoir un MVP pour le 6 décembre
 
 ## 21 novembre 2017
 
