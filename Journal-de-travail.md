@@ -21,7 +21,7 @@ Tâches
 
 ## 12 décembre 2017
 
-* Débogage de l'affichage
+* Débogage de l'affichage (Toolbar et Listview)
 * Création d'un service de lecture de musique
 
 **4h00**
