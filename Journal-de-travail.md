@@ -1,3 +1,24 @@
+## 19 décembre 2017
+
+* Amélioration/débug de l'affichage et du fonctionnement du lecteur de musique
+* Avancement du rapport
+
+**5h00**
+
+## 18 décembre 2017
+
+* Création d'un contrôleur pour le lecteur de musique
+
+**2h**
+
+## 13 décembre 2017
+
+### Revue hebdomadaire
+Tâches
+
+* Finir le lecteur de musique
+* Avancer le rapport
+
 ## 12 décembre 2017
 
 * Débogage de l'affichage
