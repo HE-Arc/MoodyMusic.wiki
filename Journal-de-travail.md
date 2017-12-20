@@ -1,3 +1,11 @@
+## 20 décembre 2017
+
+### Revue hebdomadaire
+Tâches
+* Continuer le rapport
+* Faire le lien entre humeur détecté et lancement d'une playlist
+* Débogage
+
 ## 19 décembre 2017
 
 * Amélioration/débug de l'affichage et du fonctionnement du lecteur de musique
