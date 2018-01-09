@@ -1,3 +1,29 @@
+## 9 janvier 2018
+
+* Correction de bugs lors de requêtes à l'API Gracenote
+* Amélioration et débogage du lien humeur/playlist
+* Nettoyage et corrections mineures du code
+
+**3h30**
+
+## 5 janvier 2018
+
+* Lancement basique d'une playlist après détection d'émotion
+
+**2h00**
+
+## 4 janvier 2018
+
+* Mise à jour du modèle de base de données pour le lien entre humeur et playlist jouée
+
+**3h00**
+
+## 21 décembre 2017
+
+* Début du mapping entre humeur et playlist
+
+**1h00**
+
 ## 20 décembre 2017
 
 ### Revue hebdomadaire
