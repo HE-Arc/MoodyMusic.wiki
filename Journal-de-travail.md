@@ -3,8 +3,9 @@
 * Correction de bugs lors de requêtes à l'API Gracenote
 * Amélioration et débogage du lien humeur/playlist
 * Nettoyage et corrections mineures du code
+* Avancement du rapport
 
-**3h30**
+**4h30**
 
 ## 5 janvier 2018
 
