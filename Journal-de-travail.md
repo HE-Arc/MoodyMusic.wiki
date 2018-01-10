@@ -1,3 +1,12 @@
+## 10 janvier 2018
+
+### Revue hebdomadaire
+Tâches
+
+* Continuer le rapport
+* Fonctionnalité de rafraîchissement des musiques
+* Débogage
+
 ## 9 janvier 2018
 
 * Correction de bugs lors de requêtes à l'API Gracenote
@@ -29,6 +38,7 @@
 
 ### Revue hebdomadaire
 Tâches
+
 * Continuer le rapport
 * Faire le lien entre humeur détecté et lancement d'une playlist
 * Débogage
