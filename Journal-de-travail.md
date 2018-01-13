@@ -1,4 +1,25 @@
+## 13 janvier 2018
+
+* Débogage du lecteur
+* Avancement du rapport
+
+**2h**
+
+## 12 janvier 2018
+
+* Avancement du rapport
+
+**1h**
+
+## 11 janvier 2018
+
+* Avancement du rapport
+
+**1h**
+
 ## 10 janvier 2018
+
+* Avancement du rapport
 
 ### Revue hebdomadaire
 Tâches
@@ -6,6 +27,8 @@ Tâches
 * Continuer le rapport
 * Fonctionnalité de rafraîchissement des musiques
 * Débogage
+
+**1h**
 
 ## 9 janvier 2018
 
