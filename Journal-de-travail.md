@@ -1,3 +1,15 @@
+## 16 janvier 2018
+
+* Ajout de la fonctionnalité de rafraîchissement des playlists
+
+**3h30**
+
+## 15 janvier 2018
+
+* Avancement du rapport
+
+**1h30**
+
 ## 13 janvier 2018
 
 * Débogage du lecteur
