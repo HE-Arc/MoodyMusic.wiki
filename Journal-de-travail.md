@@ -1,3 +1,11 @@
+## 17 janvier 2018
+
+### Revue hebdomadaire
+Tâches
+
+* Finir le rapport avec les corrections proposées
+* Documenter les bugs restant
+
 ## 16 janvier 2018
 
 * Ajout de la fonctionnalité de rafraîchissement des playlists
