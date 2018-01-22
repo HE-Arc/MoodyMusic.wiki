@@ -3,8 +3,9 @@
 * Avancement du rapport
 * Ajout de commentaires dans le code
 * Ajout du menu about
+* Correction de bogues mineur
 
-**3h00**
+**3h30**
 
 ## 20 janvier 2018
 
