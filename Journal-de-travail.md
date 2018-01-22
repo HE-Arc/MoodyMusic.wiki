@@ -1,3 +1,21 @@
+## 22 janvier 2018
+
+* Avancement du rapport
+
+**2h00**
+
+## 20 janvier 2018
+
+* Avancement du rapport
+
+**3h00**
+
+## 19 janvier 2018
+
+* Correction du rapport
+
+**1h00**
+
 ## 17 janvier 2018
 
 ### Revue hebdomadaire
