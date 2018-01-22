@@ -1,8 +1,10 @@
 ## 22 janvier 2018
 
 * Avancement du rapport
+* Ajout de commentaires dans le code
+* Ajout du menu about
 
-**2h00**
+**3h00**
 
 ## 20 janvier 2018
 
