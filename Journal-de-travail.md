@@ -1,6 +1,13 @@
 ## 22 janvier 2018
 
 * Avancement du rapport
+* Création et ajout d'une icône pour l'application
+
+**4h00**
+
+## 22 janvier 2018
+
+* Avancement du rapport
 * Ajout de commentaires dans le code
 * Ajout du menu about
 * Correction de bogues mineur
