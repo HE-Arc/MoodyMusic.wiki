@@ -1,3 +1,10 @@
+## 24 janvier 2018
+
+* Finalisation du rapport
+* Nettoyage du code
+
+**3h00**
+
 ## 22 janvier 2018
 
 * Avancement du rapport
