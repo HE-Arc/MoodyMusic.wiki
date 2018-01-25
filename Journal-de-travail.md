@@ -1,11 +1,22 @@
+## 25 janvier 2018
+
+* Création du readme
+* Rassemblement des délivrables
+* Relecture du rapport
+
+**3h00**
+
 ## 24 janvier 2018
 
 * Finalisation du rapport
 * Nettoyage du code
 
+### Revue hebdomadaire
+* Possible de préparer le powerpoint jusqu'au jour de la présentation
+
 **3h00**
 
-## 22 janvier 2018
+## 23 janvier 2018
 
 * Avancement du rapport
 * Création et ajout d'une icône pour l'application
