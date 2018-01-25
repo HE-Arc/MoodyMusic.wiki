@@ -1,3 +1,5 @@
+## 26 janvier 2018 Fin du projet
+
 ## 25 janvier 2018
 
 * Création du readme
@@ -316,7 +318,7 @@ Tâches
 
 ## 20 octobre 2017
 
-* Correction du cahier des spécifications 
+* Correction du cahier des spécifications
 
 **1h**
 
@@ -433,7 +435,7 @@ Tâches
 
 **1h**
 
-## 19 septembre 2017
+## 19 septembre 2017 Début du projet
 
 * Démarrage du projet Moody Music
 * Premières recherches sur l'état de l'art
